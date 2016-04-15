@@ -1,6 +1,6 @@
 Welcome to the AdaGate wiki!
 
-This first entry is aimed at helping GNU/Linux users get AdaGate to run on their distro.
+This first entry is aimed at helping users get AdaGate to run, especially on their linux distro.
 
 **ver 5.9.1 -- 12apr16**
 
